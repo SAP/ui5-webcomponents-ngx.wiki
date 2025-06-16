@@ -5,7 +5,7 @@
 - version `0.4.7` compiled with Angular **19** and ui5-webcomponents version 2.10
 - version `0.4.6` compiled with Angular **19** and ui5-webcomponents version 2.9
 - version `0.4.5` compiled with Angular **19** and ui5-webcomponents version 2.8
-- version **`>=0.4.2`** compiled with Angular **19** and ui5-webcomponents version >=2.7.2
+- version **`0.4.2`** compiled with Angular **19** and ui5-webcomponents version 2.7.2
 - version **`0.3.3`** compiled with Angular **18** and ui5-webcomponents version =2.6.2
 - version **`0.3.y`** compiled with Angular **18** and ui5-webcomponents version >=2.4
 - version **`0.2.1`** compiled with Angular **17** and ui5-webcomponents version 2.1.1
