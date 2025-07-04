@@ -1,6 +1,7 @@
 # Angular Version Support
 `ui5-webcomponents-ngx` is supporting multiple Angular major versions. This is achieved by supporting multiple `ui5-webcomponents-ngx` minor versions:
 
+- version `0.5.1` compiled with Angular **20** and ui5-webcomponents version 2.12
 - version `0.5.0` compiled with Angular **20** and ui5-webcomponents version 2.11
 - version `0.4.8` compiled with Angular **19** and ui5-webcomponents version 2.11
 - version `0.4.7` compiled with Angular **19** and ui5-webcomponents version 2.10
